@@ -1,29 +1,7 @@
 # Leon
 
-A clean one-page agency template: services, portfolio, about and contact. HTML
-and CSS with Font Awesome icons.
+An agency landing page I built while working through a front-end course. The layout is the course exercise (it calls itself "Template One"); the HTML and CSS in this repo are mine.
 
-## Sections
+Services, portfolio, about and contact, one page each, then the footer. Open `index.html` in a browser; there is no build step.
 
-Header and hero ("Hello There"), Services, Portfolio, About, Contact, and the
-footer.
-
-## Layout
-
-```
-index.html          the page
-css/normalize.css   browser reset
-css/all.min.css     Font Awesome icons
-css/styles.css      the design
-imgs/               portfolio pieces and backgrounds
-webfonts/           the icon font
-```
-
-## Running it
-
-Open `index.html`; no build step and no dependencies.
-
-## Notes
-
-- Sample copy and stock images.
-- The contact form is markup only.
+The copy and the photos are placeholders, and the contact form does not send anything. Not an original design.
